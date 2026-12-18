@@ -8,15 +8,13 @@ import numpy as np
 
 from .core.logging import getLogger, log_file
 
+from snews import data
+
 log_default = getLogger(__name__)
 
 # Check if detector name is in registered list.
-detector_file = os.path.abspath(
-    os.path.join(os.path.dirname(__file__), "etc/detector_properties.json")
-)
-with open(detector_file) as file:
-    snews_detectors = json.load(file)
-snews_detectors = list(snews_detectors.keys())
+
+snews_detectors = data.detectors.names
 
 
 class SnewsFormat:
