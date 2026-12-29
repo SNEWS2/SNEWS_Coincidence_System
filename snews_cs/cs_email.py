@@ -12,6 +12,7 @@ import smtplib
 
 # Import the email modules we'll need
 import email
+import email.mime.multipart
 import email.mime.text
 import email.mime.application
 
